@@ -243,33 +243,17 @@ Restart the app and run `python queuectl.py status` — previous jobs persist.
 
 ---
 
-##  Future Enhancements
 
-| Feature | Description |
-|----------|-------------|
-| **DLQ Retry** | Add `queuectl dlq retry <job_id>` command |
-| **Job Priority** | Add job priority field and sorting |
-| **Scheduled Jobs** | Add `run_at` support for delayed execution |
-| **Timeouts** | Abort jobs exceeding specified duration |
-| **Logging** | Store stdout/stderr output in DB |
-| **Web Dashboard** | Simple Flask dashboard for job visualization |
+## 🎥 Documentation & Demo Video
+
+A short demo video showcasing how **QueueCTL** works — including job enqueueing, worker execution, retries, DLQ handling, and persistence.
+
+📽️ **Watch here:**  
+[![QueueCTL Demo Video]](https://drive.google.com/file/d/1vi11LN0DC2WJ57blCb5dSQSM4HF_EdLH/view?usp=drive_link)
+
+
 
 ---
-
-##  Evaluation Checklist
-
-| Feature | Implemented |
-|----------|--------------|
-| Enqueue jobs | ✅ |
-| Persistent storage | ✅ |
-| Multiple workers | ✅ |
-| Retry & exponential backoff | ✅ |
-| Dead Letter Queue | ✅ |
-| Graceful shutdown | ✅ |
-| CLI interface | ✅ |
-| Documentation | ✅ |
-| Testing coverage | ✅ |
-
 
 ## 👨 Author
 
